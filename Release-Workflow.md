@@ -1,4 +1,3 @@
-# Release Workflow
 This document describes the process of releasing a new stable image tag/version for Workbench.
 
 ## Repositories
