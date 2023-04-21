@@ -27,6 +27,7 @@ Repeat the same procedure for `workbench-helm-chart`:
 1. Update documentation
 2. Create a new tag from `main` with the new version number (freshly tested and stable)
     * Add CHANGELOG / patch notes here for full release that contains a description of the changes
+3. Pin to new version/tag/branch/commit in subrepos of top-level `ndslabs` repo
 
 ## After the release
 Backport any missing changes from `main` into `develop`
