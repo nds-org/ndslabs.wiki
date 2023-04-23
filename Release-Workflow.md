@@ -8,7 +8,7 @@ This document describes the process of releasing a new stable image tag/version 
         * `public/swagger.yml`: This should match the version from API server
         * `package.json`: Read by /api/v1/version endpoint and github actions
 2. (Optional) create release branch, test until ready to merge
-3. `git checkout main && git pull origin release-x.x.x && git push origin main` 
+3. `git checkout main && git pull origin release/x.x.x && git push origin main` 
     * Pushes to `main` will trigger new Docker images to be built and pushed automatically
     * MAKE SURE that versions are rolled before pushing to main, or you will overwrite the existing version tags
 
@@ -21,7 +21,7 @@ Repeat the same procedure for `workbench-helm-chart`:
 2. (Optional) create release branch and test
     * Run a quick smoke test with newly-tagged resources
 3. Checkout `main`, pull in release branch (or `develop`), push to `main`
-    * `git checkout main && git pull origin release-x.x.x && git push origin main`
+    * `git checkout main && git pull origin release/x.x.x && git push origin main`
 
 ## After testing, update documentation and tag `main`
 1. Update documentation
@@ -37,7 +37,7 @@ Backport any missing changes from `main` into `develop`
 * Aside: Why does this not work with a PR?
 ______________________________
  
-#### Legacy (V1) Workbench
+#### Legacy (V1) Workbench Versioned Resources
 * ndslabs v1.x
     * ~~`gui/swagger.yaml`~~: NDS Labs swagger API spec version number
     * ~~`apiserver/cmd/clientVersion.go`~~: NDS Labs CLI version number / build date
